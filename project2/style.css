@@ -1,0 +1,337 @@
+@import url("reset.css");
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Funnel+Sans:ital,wght@0,300..800;1,300..800&family=Gelasio:ital,wght@0,400..700;1,400..700&family=Inder&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Manrope:wght@200..800&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playwrite+IN:wght@100..400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Ribeye&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+.container {
+    max-width: 1232px;
+    margin: 0 auto;
+}
+
+.btn{
+    background: #DE3C3C;
+padding: 12px 20px;
+border-radius: 4px;
+color: #FFFFFF;
+/* display: flex; */
+gap: 7px;
+font-family: Poppins;
+font-weight: 500;
+font-size: 13px;
+line-height: 100%;
+letter-spacing: 0px;
+}
+.header{
+    padding-top: 40px;
+}
+
+
+
+.header_link{
+    font-family: Poppins;
+font-weight: 300;
+font-size: 13px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0px;
+color: #414141;
+}
+.header_list{
+    display: flex;
+    gap: 61px;
+}
+.header_container{
+display: flex;
+justify-content: space-between;
+align-items: center;
+
+}
+.header_btn{
+    background-color: #DE3C3C;
+    padding: 9px 20px;
+    border-radius: 4px;
+    color: #FFFFFF;
+    display: flex;
+    gap: 5px;
+    font-family: Poppins;
+font-weight: 500;
+font-size: 13px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0px;
+
+}
+.header_nav{
+    display: flex;
+    gap: 61px;
+    align-items: center;
+}
+.hero_btn{
+background: #DE3C3C;
+padding: 12px 20px;
+border-radius: 4px;
+color: #FFFFFF;
+display: flex;
+gap: 7px;
+font-family: Poppins;
+font-weight: 500;
+font-size: 13px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0px;
+}
+
+.hero{
+    padding-top: 145px;
+}
+
+.hero_container{
+    display: flex;
+    gap: 107px;
+    align-items: center;
+
+}
+.hero_title{
+    font-family: Poppins;
+font-weight: 500;
+font-size: 24px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0px;
+margin-bottom: 12px;
+
+}
+.hero_info{
+    font-family: Roboto;
+font-weight: 400;
+font-size: 16px;
+leading-trim: NONE;
+line-height: 28px;
+letter-spacing: 0px;
+color: #C5C5C5;
+margin-bottom: 25px;
+}
+.hero_text{
+    max-width: 480px ;
+}
+
+.rating_title{
+    font-family: Poppins;
+font-weight: 500;
+font-size: 18px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0px;
+margin-bottom: 13px;
+}
+.rating_info{
+font-family: Roboto;
+font-weight: 400;
+font-size: 14px;
+leading-trim: NONE;
+line-height: 24px;
+letter-spacing: 0px;
+margin-bottom: 13px;
+color: #C5C5C5;
+max-width: 380px;
+}
+
+.rating_block{
+    max-width: 480px;
+    border: 2px solid #C5C5C526;
+    padding: 55px 30px 38px;
+    border-radius: 6px;
+}
+
+.rating_block:first-child{
+    margin-bottom: 130px;
+}
+
+.block__round {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: hsla(0, 0%, 85%, 0.2);
+    border-radius: 50px;
+    margin-bottom: 15px;
+}
+.rating{
+    padding-bottom:176px;
+}
+.rating_container{
+    display: flex;
+    gap: 153px;
+    height: 780px;
+
+}
+.rating_right{
+  align-self: flex-end;  
+}
+.track_title{
+    text-align: center;
+    font-family: Poppins;
+font-weight: 500;
+font-size: 26px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0px;
+text-align: center;
+margin-bottom: 12px;
+
+
+}
+.track_info{
+    text-align: center;
+    font-family: Roboto;
+font-weight: 400;
+font-size: 14px;
+leading-trim: NONE;
+line-height: 24px;
+letter-spacing: 0px;
+margin-bottom: 30px;
+}
+.header_btn{
+    
+}
+.track_container{
+    text-align: center;
+}
+.track{
+    background-image: url("./img/jacob-miller-329801-unsplash.png");
+    color: #FFFFFF;
+    padding-bottom: 95px;
+    padding-top: 96px;
+}
+.few{
+    padding-top: 200px;
+}
+.few_title{
+    text-align: center;
+    padding-bottom: 396px;
+    font-family: Poppins;
+font-weight: 500;
+font-size: 24px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0px;
+}
+.few_info{
+    text-align: center;
+    max-width: 940px;
+    font-family: Poppins;
+font-weight: 300;
+font-size: 32px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0px;
+text-align: center;
+}
+.few_bg{
+    background-image: url("./Group\ 21.png");
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-size: cover;
+    background-position: center top;
+    height: 691px;
+}
+.few_text{
+    text-align: center;
+    font-family: Roboto;
+font-weight: 400;
+font-size: 14px;
+leading-trim: NONE;
+line-height: 24px;
+letter-spacing: 0px;
+margin-top: 51px;
+color: #C5C5C5;
+padding-bottom: 40px;
+}
+
+
+.swiper-pagination-bullet{
+    width: 5px;
+    height: 5px;
+}
+.swiper-pagination-bullet-active{
+    background-color: #DE3C3C;
+    width: 10px;
+    height: 10px;
+}
+
+.swiper-pagination{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.host_title{
+    text-align: center;
+    font-family: Poppins;
+font-weight: 500;
+font-size: 24px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0px;
+margin-top: 200px;
+
+
+}
+.host_info{
+    text-align: center;
+    font-family: Roboto;
+font-weight: 400;
+font-size: 14px;
+leading-trim: NONE;
+line-height: 24px;
+letter-spacing: 0px;
+color: #C5C5C5;
+}
+
+.hat_title{
+font-family: Poppins;
+font-weight: 500;
+font-size: 18px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0px;
+}
+
+.hat_info{
+font-family: Roboto;
+font-weight: 400;
+font-size: 14px;
+leading-trim: NONE;
+line-height: 24px;
+letter-spacing: 0px;
+text-align: center;
+color: #C5C5C5;
+margin-bottom: 40px;
+    }
+.hat_price{
+    font-family: Poppins;
+font-weight: 300;
+font-size: 32px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0px;
+text-align: center;
+color: #FFAA64;
+margin-top: 92px;
+}
+
+.hat_block{
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #C5C5C54D;
+    align-items: center;
+    margin-top: 80px;
+    max-width: 270px;
+    padding: 40px 35px;
+    border-radius: 6px;
+}
+.host_row{
+    display: flex;
+    gap: 51px;
+
+}
